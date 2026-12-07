@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "last_attempt_status": "reported",
-  "last_attempt_message": "새 유효 스냅샷 비교 및 이메일 발송 완료",
+  "last_attempt_status": "duplicate_valid_snapshot",
+  "last_attempt_message": "직전 유효 스냅샷과 내용이 동일합니다",
   "last_snapshot_hash": "5c8b6baf26b0d78453f4da9c29f8eb1c6a0ddcd92e9e840f607a982945020a97",
   "last_snapshot_path": "snapshots/2026-12-07.csv",
   "last_snapshot_saved_at": "2026-12-07T07:21:44+09:00",
