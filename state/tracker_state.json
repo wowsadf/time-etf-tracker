@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "last_attempt_status": "saved_without_stock_quantity_change",
-  "last_attempt_message": "주식 수량·편입·편출 변화가 없어 스냅샷만 보존하고 AI·메일을 생략했습니다",
+  "last_attempt_status": "duplicate_valid_snapshot",
+  "last_attempt_message": "직전 유효 스냅샷과 내용이 동일합니다",
   "last_snapshot_hash": "50b7e07184e1e40ea38b722d874677b6cc90248d211abd0f5f46d94d882c6cbc",
   "last_snapshot_path": "snapshots/2026-12-09.csv",
   "last_snapshot_saved_at": "2026-12-09T07:21:37+09:00",
