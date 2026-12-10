@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "last_attempt_status": "reported",
-  "last_attempt_message": "새 유효 스냅샷 비교 및 이메일 발송 완료",
+  "last_attempt_status": "empty_template",
+  "last_attempt_message": "헤더만 있고 실제 구성종목 데이터가 없습니다",
   "last_snapshot_hash": "516a9ea1ccfa7cabdcb718a37231bb21c0083d0100e885ab6dea54910ba845d7",
   "last_snapshot_path": "snapshots/2026-12-10.csv",
   "last_snapshot_saved_at": "2026-12-10T10:28:28+09:00",
